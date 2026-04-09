@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>closet das primas</title>
+</head>
+
+<body>
+    <h2>Galeria</h2>
+    <button onclick="mostrarDetalhes('calça jeans', 'R$ 100')">calça jeans R$100,00</button>
+    <button onclick=" mostrarDetalhes(' saia cargo' , ' R$ 40' )">saia cargo R$40,00</button>
+    <button onclick="mostrarDetalhes('baby tee, 'R$ 50')">baby tee R$50,00</button> 
+    <button onclick="mostrarDetalhes('vestido longo', 'R$150 ')">vestido longo R$150,00</button>
+    <button onclick="mostrarDetalhes('shorts', 'R$30 ')">shorts R$30,00</button> 
+    <button onclick="mostrarDetalhes('biquini', 'R$100 ')">biquini R$100,00</button>
+    <button onclick="mostrarDetalhes('conjunto de frio', 'R$200')">conjunto de frio R$200,00</button>
+    <div id="modal"style ="display:nome; position:fixed; top:50%; left:50%; transform:translate(-50%, -50%); background-color:#fff; padding:20px; border:1px solid #000;">
+        <div style="background-color: rgb(122, 127, 131);" padding: 20px; margin: 100px auto; width: 300px; text-aling: center;>
+            <h3 id ="modal-titulo"></h3>
+            <p id="modal-preco"></p>
+            <button onclick="fecharModal()">Fechar</button>
+        </div>
+        </div> 
+        <div id="resultado"class="resultado"></div>
+     <script>
+        function mostrarDetalhes(titulo, preco) {
+            document.getElementById("modal-titulo").innerText = titulo;
+            document.getElementById("modal-preco").innerText = preco;
+            document.getElementById("modal").style.display = "block";
+        }
+        function fecharModal() {
+            document.getElementById("modal").style.display = "none";
+        }
+     </script>
+    
+</body>
+
+</html>
